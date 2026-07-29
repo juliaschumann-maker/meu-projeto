@@ -1,9 +1,9 @@
-// Função para simular a intenção de adoção
+// Função interativa para o botão de adoção
 function solicitarAdocao(nomePet) {
-    alert(`Ficamos muito felizes pelo seu interesse em adotar o(a) ${nomePet}! 🐾\n\nEm breve entraremos em contato para explicar o processo de adoção responsável.`);
+    alert(`Ficamos felizes com o seu interesse em adotar o(a) ${nomePet}! 🐾\nEm breve entraremos em contato para explicar o processo.`);
 }
 
-// Suavizar a navegação ao clicar nos links do menu
+// Suavizar a rolagens nos links de navegação
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     anchor.addEventListener('click', function (e) {
         e.preventDefault();
@@ -14,5 +14,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
                 behavior: 'smooth'
             });
         }
+    });
+});
     });
 });
