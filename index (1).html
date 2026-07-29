@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Amor de Quatro Patas - Adoção e Cuidados</title>
+    <title>Amor de Quatro Patas - Adoção & Cuidados</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,7 +13,7 @@
         <nav>
             <ul>
                 <li><a href="#inicio">Início</a></li>
-                <li><a href="#adocao">Adotar</a></li>
+                <li><a href="#adocao">Adote</a></li>
                 <li><a href="#dicas">Como Dar Amor</a></li>
                 <li><a href="#contato">Contato</a></li>
             </ul>
@@ -22,27 +22,64 @@
 
     <section id="inicio" class="hero">
         <div class="hero-content">
-            <h1>Mude uma vida: Adote um amigo!</h1>
-            <p>Milhares de animais esperam por um lar cheio de carinho. Descubra como fazer a diferença.</p>
+            <h1>Encontre seu novo melhor amigo</h1>
+            <p>Transforme uma vida através da adoção e aprenda a dar todo o amor que seu pet merece.</p>
             <a href="#adocao" class="btn">Quero Adotar</a>
         </div>
     </section>
 
     <section id="adocao" class="container">
-        <h2>Encontre seu Novo Melhor Amigo</h2>
-        <p class="subtitle">Conheça alguns dos bichinhos que estão ansiosos por um lar:</p>
-        
-        <div class="cards-grid">
-            <div class="card">
-                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=500" alt="Cão Caramelo">
-                <div class="card-info">
-                    <h3>Thor</h3>
-                    <p><strong>Idade:</strong> 2 anos</p>
-                    <p><strong>Porte:</strong> Médio</p>
-                    <p>Carinhoso, brincalhão e adora dar passeios no parque.</p>
-                    <button class="btn-adotar" onclick="solicitarAdocao('Thor')">Tenho Interesse</button>
+        <h2>Esperando por um Lar</h2>
+        <div class="pet-grid">
+            <div class="pet-card">
+                <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=400" alt="Cachorro Pipoca">
+                <h3>Pipoca</h3>
+                <p>Macho • 2 anos • Muito brincalhão e carinhoso.</p>
+                <button class="btn-adotar" onclick="solicitarAdocao('Pipoca')">Quero Adotar</button>
+            </div>
+            <div class="pet-card">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=400" alt="Gato Luna">
+                <h3>Luna</h3>
+                <p>Fêmea • 1 ano • Calma, ama um dengo e um bom cochilo.</p>
+                <button class="btn-adotar" onclick="solicitarAdocao('Luna')">Quero Adotar</button>
+            </div>
+            <div class="pet-card">
+                <img src="https://images.unsplash.com/photo-1537151608828-ea2b11777ee8?w=400" alt="Cachorro Bob">
+                <h3>Bob</h3>
+                <p>Macho • 4 anos • Companheiro e se dá bem com crianças.</p>
+                <button class="btn-adotar" onclick="solicitarAdocao('Bob')">Quero Adotar</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="dicas" class="dicas-section">
+        <div class="container">
+            <h2>Como Demonstrar Amor e Carinho</h2>
+            <div class="dicas-grid">
+                <div class="dica-box">
+                    <h3>🗣️ Comunicação e Voz</h3>
+                    <p>Fale com um tom suave e calmo. Os pets reconhecem a intenção da sua voz e se sentem seguros e amados.</p>
+                </div>
+                <div class="dica-box">
+                    <h3>🎾 Tempo de Qualidade</h3>
+                    <p>Reserve momentos diários para brincadeiras e passeios. A atenção dedicada fortalece o vínculo entre vocês.</p>
+                </div>
+                <div class="dica-box">
+                    <h3>🛋️ Espaço Confortável</h3>
+                    <p>Ofereça um cantinho limpo, aquecido e seguro para ele descansar sem ser perturbado.</p>
+                </div>
+                <div class="dica-box">
+                    <h3>🩺 Saúde e Nutrição</h3>
+                    <p>Demonstrar amor também é cuidar da saúde: alimentação de qualidade, água fresca e visitas regulares ao veterinário.</p>
                 </div>
             </div>
+        </div>
+    </section>
 
-            <div class="card">
-                <img src="
+    <footer id="contato">
+        <p>🐾 Amor de Quatro Patas - Faça a diferença na vida de um animal.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
